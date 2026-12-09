@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:06:32.092469Z",
+  "generated_at": "2026-12-09T00:12:21.142984Z",
   "source_note": "Written by FSDTracker/tools/fsd_scraper.py (v4). A listing is included only when FSD/EAP/Boost/SC01 is photo-verified from the software screen or matched in the listing description with an ownership claim (included/purchased/lifetime/package) \u2014 hardware-only mentions (FSD computer, capability, TACC/Autosteer) and time-limited FSD promos are rejected. Evidence quotes the exact matched wording.",
   "listings": [
     {
@@ -374,7 +374,7 @@
       "trim": "",
       "price_cad": 27500,
       "mileage_km": 130000,
-      "city": "Mississauga",
+      "city": "Woodbridge",
       "province": "ON",
       "lat": null,
       "lon": null,
@@ -946,7 +946,7 @@
       "year": 2022,
       "model": "Model Y",
       "trim": "",
-      "price_cad": 41998,
+      "price_cad": 40998,
       "mileage_km": 104623,
       "city": "Abbotsford",
       "province": "BC",
@@ -990,7 +990,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-08",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "76a916c323d2",
@@ -1251,7 +1251,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-08",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "fd4581fed2c3",
@@ -1465,32 +1465,6 @@
       "missing_runs": 0
     },
     {
-      "id": "6f4e2fe9f767",
-      "title": "2025 Tesla Model 3",
-      "year": 2025,
-      "model": "Model 3",
-      "trim": "",
-      "price_cad": 49000,
-      "mileage_km": 71000,
-      "city": "St. Albert",
-      "province": "AB",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Private",
-      "seller_name": "",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-dual-motor-with-fsd-for-life-electric-cat_ma51520gr201429tr481946-4d209f0a-82ee-40e0-ba9f-6a10a2681f08",
-      "packages": [
-        "FSD Included"
-      ],
-      "hardware": null,
-      "evidence": "Description says: \u201c\u2026get a refreshed (Highland) Model 3 with lifetime FSD (attached to the VIN and will transfer to new owner) Small\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-06",
-      "demo": false,
-      "missing_runs": 1
-    },
-    {
       "id": "18c8443802e6",
       "title": "2023 Tesla Model Y",
       "year": 2023,
@@ -1592,7 +1566,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-08",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "ca5089fbf769",
@@ -1642,9 +1616,9 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026a Model S S70 FUSC package, super rare. Lifetime free supercharging (sc01). S70 model, clean title and no a\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-08",
       "demo": false,
-      "missing_runs": 1
+      "missing_runs": 0
     },
     {
       "id": "2453d8f7696d",
@@ -1678,7 +1652,7 @@
       "year": 2022,
       "model": "Model Y",
       "trim": "",
-      "price_cad": 36990,
+      "price_cad": 38990,
       "mileage_km": 137213,
       "city": "Brampton",
       "province": "ON",
@@ -1687,7 +1661,7 @@
       "seller_type": "Dealer",
       "seller_name": "First Line Auto Sales Inc",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-performance-full-self-driving-included-package-electric-cat_ma51520gr201431tr9937-d8dc5cc4-3130-4d52-ae0e-6cdbcb819c9c",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-performance-full-self-driving-included-package-electric-black-cat_ma51520gr201431tr9937-d8dc5cc4-3130-4d52-ae0e-6cdbcb819c9c",
       "packages": [
         "FSD Included"
       ],
@@ -1771,6 +1745,84 @@
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model Y Long Range AWD *Acceleration boost CASH PRICE $39,995, FINANCE PRICE $37,9\u2026\u201d",
+      "evidence_type": "Description match",
+      "first_seen": "2026-12-08",
+      "demo": false,
+      "missing_runs": 0
+    },
+    {
+      "id": "a0decb2e3eb7",
+      "title": "2024 Tesla Cybertruck",
+      "year": 2024,
+      "model": "Cybertruck",
+      "trim": "",
+      "price_cad": 135900,
+      "mileage_km": 45841,
+      "city": "Richmond",
+      "province": "BC",
+      "lat": null,
+      "lon": null,
+      "seller_type": "Dealer",
+      "seller_name": "Jaguar Richmond/Land Rover Richmond",
+      "source": "AutoTrader.ca",
+      "url": "https://www.autotrader.ca/offers/tesla-cybertruck-foundation-series-awd-full-self-driving-fsd-included-matte-black-wrap-fixed-side-steps-20-wheels-all-terrain-electric-black-cat_ma51520gr201434-eab236c8-5a1b-4628-9a49-b3862a1ac8a2",
+      "packages": [
+        "FSD Included"
+      ],
+      "hardware": null,
+      "evidence": "Description says: \u201c\u20262024 Tesla Cybertruck Foundation Series AWD | Full Self Driving (FSD) Included | Matte Black Wrap | Fixed Side Steps | 20 W\u2026\u201d",
+      "evidence_type": "Description match",
+      "first_seen": "2026-12-08",
+      "demo": false,
+      "missing_runs": 0
+    },
+    {
+      "id": "00f6082a4c35",
+      "title": "2025 Tesla Model 3",
+      "year": 2025,
+      "model": "Model 3",
+      "trim": "",
+      "price_cad": 51980,
+      "mileage_km": 16320,
+      "city": "Saint-Hubert",
+      "province": "QC",
+      "lat": null,
+      "lon": null,
+      "seller_type": "Dealer",
+      "seller_name": "AutoFlash",
+      "source": "AutoTrader.ca",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-premium-awd-570km-autonomie-fsd-permanent-electric-blue-cat_ma51520gr201429tr481946-b6683518-1d50-41bd-935a-cee49afb73c2",
+      "packages": [
+        "FSD Included"
+      ],
+      "hardware": null,
+      "evidence": "Description says: \u201c\u20262025 Tesla Model 3 PREMIUM AWD, 570KM AUTONOMIE, FSD PERMANENT +Avertisseur de d\u00e9rive de la trajectoire / Lane d\u2026\u201d",
+      "evidence_type": "Description match",
+      "first_seen": "2026-12-08",
+      "demo": false,
+      "missing_runs": 0
+    },
+    {
+      "id": "83c61574700a",
+      "title": "2019 Tesla Model S",
+      "year": 2019,
+      "model": "Model S",
+      "trim": "",
+      "price_cad": 36000,
+      "mileage_km": 77104,
+      "city": "Calgary",
+      "province": "AB",
+      "lat": null,
+      "lon": null,
+      "seller_type": "Private",
+      "seller_name": "",
+      "source": "AutoTrader.ca",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-75d-awd-ltd-avail-electric-cat_ma51520gr201430tr15320-12af329f-4690-4a51-b3c8-5ad1db70f94d",
+      "packages": [
+        "EAP"
+      ],
+      "hardware": null,
+      "evidence": "Description says: \u201c\u2026,104 km! All-wheel drive (Dual Motor) * Enhanced Autopilot * Black leather interior * Beautiful wo\u2026\u201d",
       "evidence_type": "Description match",
       "first_seen": "2026-12-08",
       "demo": false,
