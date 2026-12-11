@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Stock Picker | ML-Powered Trading Signals</title>
+    <link rel="stylesheet" href="css/stock-picker.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Animated background particles -->
+    <div class="bg-particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="../index.html" class="nav-logo">
+                <i class="fas fa-arrow-left"></i> Back to Portfolio
+            </a>
+            <div class="nav-brand">
+                <i class="fas fa-chart-line"></i> StockSage AI
+            </div>
+            <div class="nav-status" id="marketStatus">
+                <span class="status-dot"></span> Market Open
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">AI-Powered</span> Stock Picker
+            </h1>
+            <p class="hero-subtitle">
+                Advanced ensemble machine learning models analyze hundreds of indicators
+                to identify the best buy/sell opportunities across global markets.
+            </p>
+        </div>
+        <div class="hero-glow"></div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="stockSearch" placeholder="Enter any stock symbol (AAPL, RY, SHOP, Reliance, etc.)" autocomplete="off">
+                    <button id="searchBtn" class="search-btn">
+                        <span class="btn-text">Analyze</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="search-exchanges">
+                    <span class="exchange-tag active" data-exchange="all">All</span>
+                    <span class="exchange-tag" data-exchange="NYSE">NYSE</span>
+                    <span class="exchange-tag" data-exchange="NASDAQ">NASDAQ</span>
+                    <span class="exchange-tag" data-exchange="TSX">TSX</span>
+                    <span class="exchange-tag" data-exchange="LSE">LSE</span>
+                    <span class="exchange-tag" data-exchange="NSE">NSE</span>
+                    <span class="exchange-tag" data-exchange="TSE">TSE</span>
+                </div>
+                <div id="searchSuggestions" class="search-suggestions"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="loader">
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+            </div>
+            <p class="loading-text" id="loadingText">Analyzing stock data...</p>
+            <div class="loading-progress">
+                <div class="loading-bar" id="loadingBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Section -->
+    <main class="main-content">
+        <div class="container">
+
+            <!-- Top Picks -->
+            <section class="section" id="topPicksSection">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-trophy"></i> Today's Top Picks
+                    </h2>
+                    <p class="section-subtitle">Based on ensemble model predictions with highest confidence</p>
+                </div>
+                <div class="picks-grid" id="topPicksGrid">
+                    <!-- Filled by JS -->
+                </div>
+            </section>
+
+            <!-- Stock Analysis Detail (shown after search) -->
+            <section class="section hidden" id="analysisSection">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-microscope"></i> <span id="analysisTitle">Stock Analysis</span>
+                    </h2>
+                </div>
+
+                <!-- Signal Card -->
+                <div class="signal-card" id="signalCard">
+                    <div class="signal-left">
+                        <div class="signal-icon" id="signalIcon">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="signal-info">
+                            <h3 class="signal-action" id="signalAction">BUY</h3>
+                            <p class="signal-desc" id="signalDesc">Strong buy signal detected</p>
+                        </div>
+                    </div>
+                    <div class="signal-right">
+                        <div class="confidence-ring" id="confidenceRing">
+                            <svg viewBox="0 0 120 120">
+                                <circle class="ring-bg" cx="60" cy="60" r="54"></circle>
+                                <circle class="ring-fill" cx="60" cy="60" r="54" id="ringFill"></circle>
+                            </svg>
+                            <div class="confidence-value" id="confidenceValue">0%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metrics Grid -->
+                <div class="metrics-grid" id="metricsGrid">
+                    <!-- Filled by JS -->
+                </div>
+
+                <!-- Price Chart -->
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h3><i class="fas fa-chart-area"></i> Price Prediction</h3>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="legend-dot actual"></span> Actual Price</span>
+                            <span class="legend-item"><span class="legend-dot predicted"></span> Predicted</span>
+                        </div>
+                    </div>
+                    <canvas id="priceChart" height="100"></canvas>
+                </div>
+
+                <!-- Model Breakdown -->
+                <div class="model-breakdown">
+                    <h3 class="breakdown-title"><i class="fas fa-brain"></i> Model Breakdown</h3>
+                    <div class="model-cards" id="modelCards">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+
+                <!-- Sell Signal / Timing -->
+                <div class="timing-card" id="timingCard">
+                    <h3><i class="fas fa-clock"></i> Recommended Holding Period</h3>
+                    <div class="timing-content" id="timingContent">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Market Overview -->
+            <section class="section" id="marketSection">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-globe"></i> Market Overview
+                    </h2>
+                </div>
+                <div class="market-ticker" id="marketTicker">
+                    <div class="ticker-track" id="tickerTrack">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Model Info -->
+            <section class="section" id="modelInfoSection">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-cogs"></i> How It Works
+                    </h2>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-network-wired"></i></div>
+                        <h4>LSTM Neural Network</h4>
+                        <p>Analyzes sequential patterns in price data over 60+ trading days to identify trends and momentum shifts.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-tree"></i></div>
+                        <h4>Random Forest</h4>
+                        <p>200 decision trees analyze 25+ technical indicators to classify buy/sell/hold signals with feature importance ranking.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-bolt"></i></div>
+                        <h4>XGBoost</h4>
+                        <p>Gradient boosted trees catch non-linear patterns and interactions between volume, volatility, and price indicators.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-layer-group"></i></div>
+                        <h4>Ensemble Voting</h4>
+                        <p>Weighted majority voting from all three models produces a final confidence-scored signal. Only signals above 70% confidence are recommended.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p><i class="fas fa-exclamation-triangle"></i> Disclaimer: This is a learning project. Not financial advice. Always do your own research.</p>
+            <p class="footer-sub">StockSage AI &copy; 2024 — Built by Simarjot Sidhu</p>
+        </div>
+    </footer>
+
+    <script src="js/stock-picker.js"></script>
+</body>
+</html>
