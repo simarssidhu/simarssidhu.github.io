@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.mealmap.app.ui.schedule.ScheduleViewModel

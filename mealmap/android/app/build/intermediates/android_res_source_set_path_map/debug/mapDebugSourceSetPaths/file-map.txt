@@ -1,0 +1,8 @@
+com.mealmap.app-pngs-0 C:\Git\simarssidhu.github.io\mealmap\android\app\build\generated\res\pngs\debug
+com.mealmap.app-updated_navigation_xml-1 C:\Git\simarssidhu.github.io\mealmap\android\app\build\generated\updated_navigation_xml\debug
+com.mealmap.app-packageDebugResources-2 C:\Git\simarssidhu.github.io\mealmap\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.mealmap.app-packageDebugResources-3 C:\Git\simarssidhu.github.io\mealmap\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.mealmap.app-debug-4 C:\Git\simarssidhu.github.io\mealmap\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.mealmap.app-debug-5 C:\Git\simarssidhu.github.io\mealmap\android\app\src\debug\res
+com.mealmap.app-main-6 C:\Git\simarssidhu.github.io\mealmap\android\app\src\main\res
+gradleHome-0 C:\Users\simar\.gradle

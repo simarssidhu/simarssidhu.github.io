@@ -1,0 +1,9 @@
+com.mealmap.app
+string app_name
+string saved_to_cookbook_toast
+string tab_drive_home
+string tab_fridge
+string tab_recipes
+string tab_schedule
+style Theme_MealMap
+style Theme_MealMap_TranslucentShare

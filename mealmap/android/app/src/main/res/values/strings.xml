@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MealMap</string>
+    <string name="saved_to_cookbook_toast">Saved to MealMap Cookbook</string>
+    <string name="tab_fridge">Fridge</string>
+    <string name="tab_recipes">Recipes</string>
+    <string name="tab_schedule">Schedule</string>
+    <string name="tab_drive_home">Drive Home</string>
+</resources>
