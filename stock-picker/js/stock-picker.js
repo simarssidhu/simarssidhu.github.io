@@ -53,10 +53,35 @@ let priceChartInstance = null;
 document.addEventListener('DOMContentLoaded', () => {
     initParticles();
     updateMarketStatus();
+    checkBackendHealth();
     renderTopPicks();
     renderMarketTicker();
     bindSearchEvents();
 });
+
+async function checkBackendHealth() {
+    const statusEl = document.getElementById('marketStatus');
+    if (!statusEl) return;
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 2500);
+    try {
+        const resp = await fetch(`${API_BASE}/api/health`, { signal: controller.signal });
+        clearTimeout(timer);
+        if (resp.ok) {
+            statusEl.classList.remove('closed');
+            statusEl.innerHTML = '<span class="status-dot"></span> Python ML Live';
+            statusEl.title = 'Connected to http://127.0.0.1:8000 (yfinance + Keras/RF/XGBoost)';
+            return true;
+        }
+    } catch {
+        clearTimeout(timer);
+    }
+    statusEl.classList.add('closed');
+    statusEl.innerHTML = '<span class="status-dot"></span> Offline Sample Mode';
+    statusEl.title = 'Python backend not detected at http://127.0.0.1:8000. Run: python stock-picker/backend/server.py';
+    return false;
+}
 
 /* ==========================================================================
    Background Particles & Market Status
@@ -553,7 +578,7 @@ async function analyzeWithBackendOrFallback(target) {
     const stockObj = target.stockObj ?? (target.price !== undefined ? target : null);
 
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 15000);
+    const timer = setTimeout(() => controller.abort(), 45000);
     let backendError = null;
 
     try {
