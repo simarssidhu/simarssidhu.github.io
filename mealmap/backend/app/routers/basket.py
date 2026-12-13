@@ -6,7 +6,9 @@ from app.database import get_db
 from app.models import GroceryStore, Ingredient, UserFridgeItem
 from app.routers.fridge import get_fridge
 from app.schemas import BasketOptimizeRequest, BasketOptimizeResponse, RestockRequest, RestockResponse
+from app.config import settings
 from app.services.basket_optimizer import optimize_basket
+from app.services.flipp_sync import sync_flyer_prices
 
 router = APIRouter(tags=["basket"])
 
@@ -80,3 +82,16 @@ def restock_fridge_from_basket(
         restocked_count=len(payload.items),
         updated_fridge_items=updated,
     )
+
+
+@router.api_route("/v1/stores/sync-flyer-prices", methods=["GET", "POST"])
+def sync_store_flyer_prices(postal_code: str | None = None, db: Session = Depends(get_db)) -> dict:
+    """Refresh flyer prices from Flipp for the given (or configured) postal code."""
+    report = sync_flyer_prices(db, postal_code or settings.flipp_postal_code)
+    return {
+        "postal_code": report.postal_code,
+        "ingredients_searched": report.ingredients_searched,
+        "skus_updated": report.skus_updated,
+        "updates": report.updates,
+        "errors": report.errors,
+    }

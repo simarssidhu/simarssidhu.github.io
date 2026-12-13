@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     seed_demo_data: bool | None = None
     auto_create_tables: bool | None = None
     split_threshold_cad: float = 5.00
+    # Postal code used for Flipp flyer-price sync (FLIPP_POSTAL_CODE).
+    flipp_postal_code: str = "L7A 0N5"
     pack_rounding_tolerance: float = 0.90
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
