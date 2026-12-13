@@ -1,0 +1,52 @@
+# MealMap Android CI: unit tests + debug APK artifact.
+#
+# One-time setup (the Muse GitHub App cannot write workflow files):
+# copy this file to .github/workflows/mealmap-android.yml in the repo,
+# then run it from the Actions tab ("MealMap Android" -> Run workflow).
+# The APK appears as the "mealmap-debug-apk" artifact on the run page;
+# download it on your phone and install it (allow "install unknown apps"
+# for your browser/files app when Android asks).
+name: MealMap Android
+
+on:
+  workflow_dispatch:
+    inputs:
+      api_base_url:
+        description: "Live backend URL baked into the APK (https://.../)"
+        required: false
+        default: ""
+  push:
+    branches: [mealmap_prototype]
+    paths:
+      - "mealmap/android/**"
+      - ".github/workflows/mealmap-android.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mealmap/android
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Unit tests
+        run: ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Build debug APK
+        env:
+          MEALMAP_API_BASE_URL: ${{ inputs.api_base_url || vars.MEALMAP_API_BASE_URL }}
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: mealmap-debug-apk
+          path: mealmap/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

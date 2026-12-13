@@ -85,6 +85,27 @@ class NetflixFeedOut(BaseModel):
     carousels: list[GenreCarouselOut]
 
 
+class CustomRecipeIngredientIn(BaseModel):
+    name: str = Field(..., min_length=1, max_length=200)
+    quantity: float = Field(..., gt=0.0)
+    base_unit: BaseUnit
+    category: str = "Pantry & Grains"
+
+
+class CustomRecipeCreate(BaseModel):
+    """Manual 'Create Custom Dish' fallback (SPEC Milestone 4)."""
+
+    user_id: UUID
+    title: str = Field(..., min_length=1, max_length=300)
+    cuisine: str = "Canadian"
+    prep_mins: int = Field(default=10, ge=0)
+    cook_mins: int = Field(default=20, ge=0)
+    servings: int = Field(default=2, ge=1)
+    default_meal_tag: MealTag | None = "Dinner"
+    genres: list[str] = []
+    ingredients: list[CustomRecipeIngredientIn] = Field(..., min_length=1)
+
+
 class IngestUrlRequest(BaseModel):
     user_id: UUID
     url: str
@@ -94,6 +115,9 @@ class IngestUrlResponse(BaseModel):
     recipe: RecipeOut
     saved_to_cookbook: bool = True
     parser_used: str
+    # True when parsing fell back to placeholder data; the client must ask
+    # the user to review/edit before trusting the ingredients.
+    needs_review: bool = False
 
 
 class CookbookToggleResponse(BaseModel):

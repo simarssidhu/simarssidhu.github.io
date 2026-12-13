@@ -1,0 +1,37 @@
+# Local full-stack dev: Postgres + API. Not a production deployment.
+#   docker compose up --build
+# API: http://localhost:8000/health   Docs: http://localhost:8000/docs
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: mealmap
+      POSTGRES_USER: mealmap
+      # Local-only throwaway password; override in a .env file if you like.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mealmap_dev_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - mealmap_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mealmap -d mealmap"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: ./backend
+    environment:
+      ENVIRONMENT: development
+      DATABASE_URL: postgresql://mealmap:${POSTGRES_PASSWORD:-mealmap_dev_password}@db:5432/mealmap
+      SEED_DEMO_DATA: "true"
+      AUTO_CREATE_TABLES: "true"
+      CORS_ORIGINS: "*"
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  mealmap_pgdata:

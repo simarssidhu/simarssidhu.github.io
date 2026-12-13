@@ -83,7 +83,8 @@ data class IngestUrlRequestDto(
 data class IngestUrlResponseDto(
     val recipe: RecipeDto,
     @SerializedName("saved_to_cookbook") val savedToCookbook: Boolean,
-    @SerializedName("parser_used") val parserUsed: String
+    @SerializedName("parser_used") val parserUsed: String,
+    @SerializedName("needs_review") val needsReview: Boolean = false
 )
 
 data class CookbookToggleResponseDto(

@@ -14,3 +14,16 @@ node_modules/
 
 # Local img duplicates
 img/*\ copy.*
+
+# MealMap build artifacts / local state (already-tracked copies need a
+# one-time `git rm -r --cached` cleanup; see mealmap/README.md)
+mealmap/backend/.venv/
+mealmap/backend/__pycache__/
+mealmap/backend/**/__pycache__/
+mealmap/backend/.pytest_cache/
+mealmap/backend/.env
+mealmap/backend/*.db
+mealmap.db
+mealmap/android/.gradle/
+mealmap/android/**/build/
+mealmap/android/local.properties

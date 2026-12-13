@@ -5,8 +5,9 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session, selectinload
 
 from app.database import get_db
-from app.models import Recipe, RecipeIngredient
+from app.models import Ingredient, Recipe, RecipeIngredient, UserCookbook
 from app.schemas import (
+    CustomRecipeCreate,
     GenreCarouselOut,
     IngestUrlRequest,
     IngestUrlResponse,
@@ -116,4 +117,58 @@ def ingest_recipe_url(payload: IngestUrlRequest, db: Session = Depends(get_db)) 
         recipe=recipe_to_out(loaded, fridge_map, saved_ids),
         saved_to_cookbook=True,
         parser_used=parser_used,
+        needs_review=parser_used == "deterministic_fallback",
     )
+
+
+@router.post("/v1/recipes/custom", response_model=RecipeOut, status_code=201)
+def create_custom_recipe(payload: CustomRecipeCreate, db: Session = Depends(get_db)) -> RecipeOut:
+    """Create a manual dish and save it to the creator's cookbook."""
+    recipe = Recipe(
+        author_id=payload.user_id,
+        title=payload.title.strip(),
+        cuisine=payload.cuisine.strip() or "Canadian",
+        prep_mins=payload.prep_mins,
+        cook_mins=payload.cook_mins,
+        servings=payload.servings,
+        default_meal_tag=payload.default_meal_tag,
+        image_url=None,
+        source_url=None,
+        source_platform="manual",
+        genres=payload.genres or ["My Custom Dishes"],
+    )
+    db.add(recipe)
+    db.flush()
+
+    seen: set = set()
+    for line in payload.ingredients:
+        name = line.name.strip()
+        ingredient = db.execute(
+            select(Ingredient).where(Ingredient.name.ilike(name))
+        ).scalar_one_or_none()
+        if ingredient is None:
+            ingredient = Ingredient(
+                name=name,
+                category=line.category,
+                base_unit=line.base_unit,
+                default_step=1.0 if line.base_unit == "each" else 25.0,
+            )
+            db.add(ingredient)
+            db.flush()
+        if ingredient.id in seen:
+            continue
+        seen.add(ingredient.id)
+        db.add(RecipeIngredient(recipe_id=recipe.id, ingredient_id=ingredient.id, quantity=line.quantity))
+
+    db.add(UserCookbook(user_id=payload.user_id, recipe_id=recipe.id))
+    db.commit()
+
+    loaded = (
+        db.execute(
+            select(Recipe)
+            .where(Recipe.id == recipe.id)
+            .options(selectinload(Recipe.recipe_ingredients).selectinload(RecipeIngredient.ingredient))
+        )
+        .scalar_one()
+    )
+    return recipe_to_out(loaded, get_user_fridge_map(db, payload.user_id), {recipe.id})
