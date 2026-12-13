@@ -14,7 +14,7 @@ on:
       api_base_url:
         description: "Live backend URL baked into the APK (https://.../)"
         required: false
-        default: ""
+        default: "https://mealmap-api.vercel.app/"
   push:
     branches: [mealmap_prototype]
     paths:

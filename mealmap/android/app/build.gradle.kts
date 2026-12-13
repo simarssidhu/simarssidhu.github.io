@@ -10,9 +10,10 @@ plugins {
 // or set MEALMAP_API_BASE_URL in the environment (CI). The default reaches a
 // backend running on the dev machine from the Android emulator.
 val mealmapApiBaseUrl: String =
-    (project.findProperty("mealmapApiBaseUrl") as String?)
-        ?: System.getenv("MEALMAP_API_BASE_URL")
-        ?: "http://10.0.2.2:8000/"
+    listOfNotNull(
+        project.findProperty("mealmapApiBaseUrl") as String?,
+        System.getenv("MEALMAP_API_BASE_URL")
+    ).firstOrNull { it.isNotBlank() } ?: "http://10.0.2.2:8000/"
 
 // A release build must never ship pointing at a cleartext dev endpoint.
 val buildingRelease = gradle.startParameter.taskNames.any { it.contains("Release") }
