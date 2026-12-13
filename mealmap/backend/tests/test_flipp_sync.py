@@ -41,6 +41,13 @@ def test_sync_updates_only_conservative_matches(db_session):
                     "valid_to": "2026-12-17T23:59:59Z",
                 },
                 {
+                    "merchant": "Walmart",
+                    "name": "Chicken Thighs 1 kg",
+                    "current_price": 10.97,
+                    "original_price": None,
+                    "valid_to": None,
+                },
+                {
                     "merchant": "FreshCo",
                     "name": "Smoked Chicken Thighs Deli Sliced 300 g",
                     "current_price": 2.99,

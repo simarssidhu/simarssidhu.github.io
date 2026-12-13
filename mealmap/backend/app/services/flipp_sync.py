@@ -43,13 +43,13 @@ MERCHANT_MATCH = {
 SEARCH_TERMS: dict[str, tuple[str, tuple[str, ...], tuple[str, ...]]] = {
     "Yellow Onion": ("yellow onions", ("onion",), ("powder", "rings", "soup", "dip", "flakes")),
     "Garlic Cloves": ("garlic", ("garlic",), ("powder", "bread", "sauce", "butter", "salt", "spread")),
-    "Baby Spinach": ("baby spinach", ("spinach",), ("dip", "pizza", "pasta", "frozen")),
+    "Baby Spinach": ("baby spinach", ("spinach",), ("dip", "pizza", "pasta", "frozen", "baby food", "purée", "puree")),
     "Roma Tomatoes": ("roma tomatoes", ("tomato",), ("sauce", "paste", "canned", "soup", "diced", "crushed")),
     "Avocado": ("avocado", ("avocado",), ("oil", "dip", "guacamole", "spread")),
     "Broccoli Crowns": ("broccoli", ("broccoli",), ("soup", "salad", "frozen", "cheese")),
     "Large Eggs": ("large eggs", ("egg",), ("chocolate", "candy", "white", "liquid", "nog")),
     "Heavy Cream 35%": ("whipping cream 35%", ("cream",), ("ice", "sour", "cheese", "whipped topping")),
-    "Salted Butter": ("salted butter", ("butter",), ("peanut", "almond", "cookies", "popcorn", "margarine")),
+    "Salted Butter": ("salted butter", ("butter",), ("peanut", "almond", "cookies", "popcorn", "margarine", "plant", "dairy free", "becel")),
     "Shredded Mozzarella": ("shredded mozzarella", ("mozzarella",), ("sticks", "pizza", "pasta")),
     "Greek Yogurt": ("greek yogurt", ("yogurt",), ("drink", "bar", "covered", "frozen")),
     "Boneless Chicken Thighs": ("chicken thighs", ("chicken", "thigh"), ("smoked", "deli", "breaded", "nuggets", "wings", "soup", "sliced")),
@@ -63,7 +63,7 @@ SEARCH_TERMS: dict[str, tuple[str, tuple[str, ...], tuple[str, ...]]] = {
     "Whole Wheat Tortillas": ("whole wheat tortillas", ("tortilla",), ("chips", "meal kit")),
     "Extra Virgin Olive Oil": ("extra virgin olive oil", ("olive oil",), ("spray", "soap", "tuna")),
     "Soy Sauce": ("soy sauce", ("soy sauce",), ("marinade", "noodle")),
-    "Pure Maple Syrup": ("maple syrup", ("maple syrup",), ("flavoured", "flavored", "cookies", "candy", "bacon")),
+    "Pure Maple Syrup": ("maple syrup", ("maple syrup",), ("flavoured", "flavored", "cookies", "candy", "bacon", "beans", "style")),
     "Garam Masala": ("garam masala", ("garam masala",), ()),
     "Crushed Tomatoes": ("crushed tomatoes", ("crushed", "tomato"), ("sauce", "soup")),
 }
@@ -143,8 +143,14 @@ def fetch_flipp_items(query: str, postal_code: str, client: httpx.Client) -> lis
     )
     response.raise_for_status()
     data = response.json()
-    items = list(data.get("items") or []) + list(data.get("ecom_items") or [])
-    return [i for i in items if isinstance(i, dict)]
+    items = []
+    for raw in data.get("items") or []:
+        if isinstance(raw, dict):
+            items.append({**raw, "_source": "flyer"})
+    for raw in data.get("ecom_items") or []:
+        if isinstance(raw, dict):
+            items.append({**raw, "_source": "ecom"})
+    return items
 
 
 def sync_flyer_prices(
@@ -201,6 +207,7 @@ def sync_flyer_prices(
                 unit_price = float(price) / pack
                 candidate = (
                     unit_price,
+                    item.get("_source", "flyer"),
                     float(price),
                     pack,
                     product[:250],
@@ -209,7 +216,7 @@ def sync_flyer_prices(
                 )
                 if chain not in best or unit_price < best[chain][0]:
                     best[chain] = candidate
-            for chain, (_, price, pack, product, valid_to, original) in best.items():
+            for chain, (_, source, price, pack, product, valid_to, original) in best.items():
                 sku = db.execute(
                     select(StoreSKU).where(
                         StoreSKU.store_id == stores[chain].id,
@@ -218,12 +225,18 @@ def sync_flyer_prices(
                 ).scalar_one_or_none()
                 if sku is None:
                     continue
-                sku.flyer_price = round(price, 2)
-                sku.flyer_valid_until = valid_to
                 sku.pack_size = pack
                 sku.product_name = product
-                if isinstance(original, (int, float)) and original > price:
-                    sku.regular_price = round(float(original), 2)
+                if source == "ecom":
+                    # Regular online shelf price, not a flyer deal.
+                    sku.regular_price = round(price, 2)
+                    sku.flyer_price = None
+                    sku.flyer_valid_until = None
+                else:
+                    sku.flyer_price = round(price, 2)
+                    sku.flyer_valid_until = valid_to
+                    if isinstance(original, (int, float)) and original > price:
+                        sku.regular_price = round(float(original), 2)
                 report.skus_updated += 1
                 report.updates.append(
                     {
@@ -232,7 +245,8 @@ def sync_flyer_prices(
                         "product_name": product,
                         "pack_size": pack,
                         "base_unit": ingredient.base_unit,
-                        "flyer_price_cad": round(price, 2),
+                        "price_cad": round(price, 2),
+                        "source": source,
                         "valid_until": valid_to.isoformat() if valid_to else None,
                     }
                 )
