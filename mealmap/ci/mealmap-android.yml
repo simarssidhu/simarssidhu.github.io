@@ -36,6 +36,10 @@ jobs:
           distribution: temurin
           java-version: "21"
 
+      # gradlew was committed without the executable bit (Windows), so fix it here.
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
       - name: Unit tests
         run: ./gradlew testDebugUnitTest --stacktrace
 
