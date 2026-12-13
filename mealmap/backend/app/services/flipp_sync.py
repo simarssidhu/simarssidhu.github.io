@@ -43,7 +43,7 @@ MERCHANT_MATCH = {
 SEARCH_TERMS: dict[str, tuple[str, tuple[str, ...], tuple[str, ...]]] = {
     "Yellow Onion": ("yellow onions", ("onion",), ("powder", "rings", "soup", "dip", "flakes")),
     "Garlic Cloves": ("garlic", ("garlic",), ("powder", "bread", "sauce", "butter", "salt", "spread")),
-    "Baby Spinach": ("baby spinach", ("spinach",), ("dip", "pizza", "pasta", "frozen", "baby food", "purée", "puree")),
+    "Baby Spinach": ("baby spinach", ("spinach",), ("dip", "pizza", "pasta", "frozen", "baby", "purée", "puree", "cereal", "oatmeal")),
     "Roma Tomatoes": ("roma tomatoes", ("tomato",), ("sauce", "paste", "canned", "soup", "diced", "crushed")),
     "Avocado": ("avocado", ("avocado",), ("oil", "dip", "guacamole", "spread")),
     "Broccoli Crowns": ("broccoli", ("broccoli",), ("soup", "salad", "frozen", "cheese")),
