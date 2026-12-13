@@ -7,13 +7,14 @@ plugins {
 
 // API endpoint is build-time configuration, not source code:
 //   ./gradlew assembleRelease -PmealmapApiBaseUrl=https://api.your-domain.example/
-// or set MEALMAP_API_BASE_URL in the environment (CI). The default reaches a
-// backend running on the dev machine from the Android emulator.
+// or set MEALMAP_API_BASE_URL in the environment (CI). The default is the
+// live production backend so any CI artifact works on a real phone; pass
+// -PmealmapApiBaseUrl=http://10.0.2.2:8000/ for emulator development.
 val mealmapApiBaseUrl: String =
     listOfNotNull(
         project.findProperty("mealmapApiBaseUrl") as String?,
         System.getenv("MEALMAP_API_BASE_URL")
-    ).firstOrNull { it.isNotBlank() } ?: "http://10.0.2.2:8000/"
+    ).firstOrNull { it.isNotBlank() } ?: "https://mealmap-api.vercel.app/"
 
 // A release build must never ship pointing at a cleartext dev endpoint.
 val buildingRelease = gradle.startParameter.taskNames.any { it.contains("Release") }
