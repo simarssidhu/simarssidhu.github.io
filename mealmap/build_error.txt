@@ -1,0 +1,7 @@
+  ./gradlew testDebugUnitTest --stacktrace
+  shell: /usr/bin/bash -e {0}
+  env:
+    JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+    JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+/home/runner/work/_temp/6ea361a2-5eda-4388-af0b-be61fdfd4ad4.sh: line 1: ./gradlew: Permission denied
+Error: Process completed with exit code 126.
