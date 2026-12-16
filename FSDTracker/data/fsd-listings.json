@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:32:39.666088Z",
+  "generated_at": "2026-12-16T21:43:34.128280Z",
   "source_note": "Written by FSDTracker/tools/fsd_scraper.py (v4). A listing is included only when FSD/EAP/Boost/SC01 is photo-verified from the software screen or matched in the listing description with an ownership claim (included/purchased/lifetime/package) \u2014 hardware-only mentions (FSD computer, capability, TACC/Autosteer) and time-limited FSD promos are rejected. Evidence quotes the exact matched wording.",
   "listings": [
     {
@@ -494,7 +494,7 @@
       "evidence_type": "Photo-verified",
       "first_seen": "2026-12-16",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "e060f5e4567e",
@@ -705,32 +705,6 @@
       "first_seen": "2026-12-16",
       "demo": false,
       "missing_runs": 0
-    },
-    {
-      "id": "a3f379c405ab",
-      "title": "2024 Tesla Cybertruck",
-      "year": 2024,
-      "model": "Cybertruck",
-      "trim": "",
-      "price_cad": 114500,
-      "mileage_km": 81000,
-      "city": "Concord",
-      "province": "ON",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Private",
-      "seller_name": "",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-cybertruck-awd-electric-grey-cat_ma51520gr201434-a7d3f91c-3b41-4341-853d-7f0341ff4a4c",
-      "packages": [
-        "FSD Included"
-      ],
-      "hardware": null,
-      "evidence": "Description says: \u201c\u2026WD Foundation series Cybertruck fully loaded with Full Self Driving bought and available for the vehicle lifetime.\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-15",
-      "demo": false,
-      "missing_runs": 1
     },
     {
       "id": "57ce93535b6b",
@@ -1095,7 +1069,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-16",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "7838d322b8a6",
@@ -1121,7 +1095,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-16",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "6331a63ac07b",
@@ -1147,7 +1121,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-16",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "dd1794fab73d",
@@ -1281,32 +1255,6 @@
       "first_seen": "2026-12-16",
       "demo": false,
       "missing_runs": 0
-    },
-    {
-      "id": "2751facf9a15",
-      "title": "2015 Tesla Model S",
-      "year": 2015,
-      "model": "Model S",
-      "trim": "",
-      "price_cad": 24998,
-      "mileage_km": 209988,
-      "city": "North York",
-      "province": "ON",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Private",
-      "seller_name": "",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-s70-electric-white-cat_ma51520gr201430-beb22006-87ae-42e9-bc4e-70804095873e",
-      "packages": [
-        "SC01"
-      ],
-      "hardware": null,
-      "evidence": "Description says: \u201c\u2026a Model S S70 FUSC package, super rare. Lifetime free supercharging (sc01). S70 model, clean title and no a\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-15",
-      "demo": false,
-      "missing_runs": 1
     },
     {
       "id": "2453d8f7696d",
@@ -1444,7 +1392,7 @@
       "year": 2024,
       "model": "Cybertruck",
       "trim": "",
-      "price_cad": 135900,
+      "price_cad": 133890,
       "mileage_km": 45841,
       "city": "Richmond",
       "province": "BC",
@@ -1878,6 +1826,32 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model 3 RWD - Enhanced Autopilot Included CLEAN CARFAX - FULLY ELECTRIC\u2026\u201d",
       "evidence_type": "Description match",
+      "first_seen": "2026-12-16",
+      "demo": false,
+      "missing_runs": 0
+    },
+    {
+      "id": "7c17126caee6",
+      "title": "2020 Tesla Model X",
+      "year": 2020,
+      "model": "Model X",
+      "trim": "",
+      "price_cad": 45900,
+      "mileage_km": 86000,
+      "city": "Summerland, Bc",
+      "province": "BC",
+      "lat": null,
+      "lon": null,
+      "seller_type": "Private",
+      "seller_name": "",
+      "source": "AutoTrader.ca",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-2020-tesla-model-x-long-range-plus-lifetime-fsd-electric-white-cat_ma51520gr201432tr15335-19a3f480-1f22-4012-a08b-06fc0cd634ea",
+      "packages": [
+        "FSD Included"
+      ],
+      "hardware": "HW3",
+      "evidence": "Software screen photo: 'Full Self-Driving Capability \u2014 Included package'",
+      "evidence_type": "Photo-verified",
       "first_seen": "2026-12-16",
       "demo": false,
       "missing_runs": 0
