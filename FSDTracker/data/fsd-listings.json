@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:51:02.018619Z",
+  "generated_at": "2026-12-21T21:42:02.033644Z",
   "source_note": "Written by FSDTracker/tools/fsd_scraper.py (v4). A listing is included only when FSD/EAP/Boost/SC01 is photo-verified from the software screen or matched in the listing description with an ownership claim (included/purchased/lifetime/package) \u2014 hardware-only mentions (FSD computer, capability, TACC/Autosteer) and time-limited FSD promos are rejected. Evidence quotes the exact matched wording.",
   "listings": [
     {
@@ -17,14 +17,14 @@
       "seller_type": "Dealer",
       "seller_name": "Car Central",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-performance-glass-roof-white-interior-360-electric-grey-cat_ma51520gr201431tr9937-621f3eb3-8b84-4d43-ba87-24943c0fa7c0",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-performance-glass-roof-white-interior-360-electric-grey-cat_ma51520gr201431mt20318tr9937-621f3eb3-8b84-4d43-ba87-24943c0fa7c0",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026erformance, Dual Motor All-Wheel Drive, Acceleration Boost (0-60 in 3.5s), Panoramic Glass Roof, H\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -43,14 +43,14 @@
       "seller_type": "Dealer",
       "seller_name": "McWilliam Auto Service",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-dual-motor-long-range-l-accelerate-pack-electric-white-cat_ma51520gr201431tr15328-af4566c8-4fce-411d-977d-d2293c7b9769",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-dual-motor-long-range-l-accelerate-pack-electric-white-cat_ma51520gr201431mt20317tr15328-af4566c8-4fce-411d-977d-d2293c7b9769",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026otor All-Wheel Drive Long Range Battery Acceleration Boost Package Single-Speed Automatic Transmis\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -69,14 +69,14 @@
       "seller_type": "Dealer",
       "seller_name": "McWilliam Auto Service",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-all-wheel-drive-electric-grey-cat_ma51520gr201429tr15314-2bb62259-9cc3-47df-8d0e-663136207631",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-all-wheel-drive-electric-grey-cat_ma51520gr201429mt20310tr15314-2bb62259-9cc3-47df-8d0e-663136207631",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026otor All-Wheel Drive Long Range Battery Acceleration Boost Package Single-Speed Automatic Transmis\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -95,16 +95,16 @@
       "seller_type": "Dealer",
       "seller_name": "Toronto Autohaus Ltd.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-pre-paid-fsd-i-yoke-i-7-seats-i-white-interior-electric-grey-cat_ma51520gr201432-81eea853-22ef-44d6-8b33-67535efa5259",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-pre-paid-fsd-i-yoke-i-7-seats-i-white-interior-electric-grey-cat_ma51520gr201432mt13693-81eea853-22ef-44d6-8b33-67535efa5259",
       "packages": [
         "FSD Included"
       ],
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20262022 Tesla Model X Pre-Paid FSD I YOKE I 7 SEATS I White Interior This vehicle has the high\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-21",
       "demo": false,
-      "missing_runs": 1
+      "missing_runs": 0
     },
     {
       "id": "8c27f50e71d6",
@@ -128,7 +128,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026uration - Full Self Driving Computer 3 -Enhanced Autopilot - Traffic-Aware Cruise Control - Autost\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -154,7 +154,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026ual Motor Long Range AWD l Computer 3 l Acceleration Boost PKG l White Interiror At McWilliam Auto\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -180,7 +180,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262021 Tesla Model Y Long Range Acceleration Boost! Immaculate 2021 Tesla Model Y Long Ran\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -206,7 +206,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X 6 Passenger | Full Self Driving Included 2016\u20132026 Electric Inventory Available | Largest S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -232,7 +232,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Following: -6 Passenger ($8500 option) -Enhanced Autopilot w/ Summon, Auto Lane Change, Auto-park\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -251,14 +251,14 @@
       "seller_type": "Dealer",
       "seller_name": "CARNEX",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-acceleration-boost-clean-carfax-white-interior-electric-black-cat_ma51520gr201431tr15328-d56a3fff-a066-43ae-a1b2-df4874926bad",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-acceleration-boost-clean-carfax-white-interior-electric-black-cat_ma51520gr201431mt20317tr15328-d56a3fff-a066-43ae-a1b2-df4874926bad",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model Y Long Range AWD |Acceleration Boost |Clean Carfax |White interior CASH PRIC\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -284,7 +284,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X Low Km | 6 Passenger | Full Self Driving Included 2016\u20132026 Electric Inventory Available | Largest S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -303,14 +303,14 @@
       "seller_type": "Dealer",
       "seller_name": "Japanese Sport Car",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-85-free-lifetime-supercharging-electric-black-cat_ma51520gr201430-7351b068-cac6-4b3a-8ec2-5905ac88aa11",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-85-free-lifetime-supercharging-electric-black-cat_ma51520gr201430mt13674-7351b068-cac6-4b3a-8ec2-5905ac88aa11",
       "packages": [
         "SC01"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262013 Tesla Model S 85 FREE LIFETIME SUPERCHARGING FREE SUPERCHARGING, SAFETY INCLUDED, cl\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -336,7 +336,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X 6 Passenger | Full Self Driving Included 2016\u20132026 Electric Inventory Available | Largest S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -362,7 +362,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X Full Self Driving Included | 7 Passenger | Low Km 2016\u20132026 Electric Inventor\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -388,7 +388,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262014 Tesla Model S P85 SC01 Free lifetime supercharging Beautiful M\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -414,7 +414,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ry: 75 kWh \u2013 385km range on full charge Free Unlimited Supercharging for Life (Fully Transferable) Free Prem\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -440,7 +440,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026esla Model S 2013 Tesla Model S RWD 70 FREE UNLIMITED SUPERCHARGING. MAIN BATTERY REPLACED BY TESLA IN 2021\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -466,7 +466,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026leration and heavy-duty towing capacity. Lifetime Full Self-Driving (FSD) Included: Fully unlocked autonomous driving features,\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -485,7 +485,7 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-100d-electric-red-cat_ma51520gr201430tr15319-d5ff69ba-f430-4975-a5cb-2f1a2bc8dfb1",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-100d-electric-red-cat_ma51520gr201430mt20308tr15319-d5ff69ba-f430-4975-a5cb-2f1a2bc8dfb1",
       "packages": [
         "FSD Included",
         "EAP",
@@ -494,7 +494,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ic Autopilot only. No Enhanced Autopilot, and the FSD package is not owned. HW3 is present, so FSD can be subscri\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -513,16 +513,16 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-11k+-upgrades-1-year-warranty-electric-white-cat_ma51520gr201431tr15328-1d6c812d-9547-44b3-a9b3-00a7ca179d9d",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-11k+-upgrades-1-year-warranty-electric-white-cat_ma51520gr201431mt20317tr15328-1d6c812d-9547-44b3-a9b3-00a7ca179d9d",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Long Range AWD UPGRADES INCLUDED: Tesla Acceleration Boost ($3000 + HST) Matte Full-Body PPF Wrap\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-21",
       "demo": false,
-      "missing_runs": 1
+      "missing_runs": 0
     },
     {
       "id": "fe9bf0995149",
@@ -546,7 +546,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X Excellent Condition, FSD & Extras included Excellent condition 2023 Tesla Model X AW\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -572,7 +572,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026ng Capability included, FSD Computer 3, Enhanced Autopilot, Smart Air Suspension, premium audio, S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -598,7 +598,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026onduite \u00e9lectrique moderne avec la technologie de conduite enti\u00e8rement autonome (sous surveillance). Dot\u00e9e d&#x27;\u00e9quipements premium et d&\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -617,16 +617,16 @@
       "seller_type": "Dealer",
       "seller_name": "Claireview Leasing",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-dual-motor-awd-fsd-winter-pkg-lease-only-electric-silver-cat_ma51520gr201430-5396b087-9b09-404d-aeb8-cd25fd12f0fc",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-dual-motor-awd-fsd-winter-pkg-lease-only-electric-silver-cat_ma51520gr201430mt13681-5396b087-9b09-404d-aeb8-cd25fd12f0fc",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model S Dual Motor AWD FSD Winter PKG *LEASE ONLY* Nous sommes fier de vous offrir cet\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-21",
       "demo": false,
-      "missing_runs": 1
+      "missing_runs": 0
     },
     {
       "id": "57ce93535b6b",
@@ -650,7 +650,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model X 2023 Tesla Model X | Lifetime Paid FSD | 6 Seater 2023 Tesla Model X Long Range AWD | Lifetime Pai\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -676,7 +676,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026del S Plaid in excellent condition, equipped with Full Self-Driving (FSD) . Premium Features &amp; Protection: Full Self-Drivin\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -704,7 +704,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-20",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "412f4245d735",
@@ -721,14 +721,14 @@
       "seller_type": "Dealer",
       "seller_name": "Abbotsford Hyundai",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-silver-cat_ma51520gr201431tr15328-746a67dc-a5a2-4b20-887f-f79b1521f7e5",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-silver-cat_ma51520gr201431mt20317tr15328-746a67dc-a5a2-4b20-887f-f79b1521f7e5",
       "packages": [
         "EAP"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ssist, and adaptive cruise control. The Enhanced Autopilot package offers cutting-edge convenience\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -747,14 +747,14 @@
       "seller_type": "Dealer",
       "seller_name": "Porsche Centre London",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-plaid-red-electric-red-cat_ma51520gr201432tr15338-1a031f92-d9ee-4ea8-baed-7be86edb7c3e",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-plaid-red-electric-red-cat_ma51520gr201432mt20322tr15338-1a031f92-d9ee-4ea8-baed-7be86edb7c3e",
       "packages": [
         "EAP"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ures, Including 22-Inch Turbine Wheels, Enhanced Autopilot, Six-Seat Configuration, Yoke Steering\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -780,7 +780,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model 3 Long Range AWD LOW KM/AWD/ACCELERATION BOOST \u2013 Finance or Pay Cash, the price is the\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -807,7 +807,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026need the vehicle Vehicle purchased with Enhanced AutoPilot ($7500 upgrade) FSD is additional $50 p\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -833,7 +833,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262016 Tesla Model X P90D| FREE LIFETIME SUPERCHARGING 2016 TESLA MODEL X P90D LUDICROUS AWD B\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -859,7 +859,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026MENTS ET OPTIONS - Autopilote am\u00e9lior\u00e9 (Enhanced Autopilot) - Ensemble d&#x27;am\u00e9liorations haut d\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -878,14 +878,14 @@
       "seller_type": "Dealer",
       "seller_name": "Hull Chrysler",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-lifetime-fsd-awd-clean-carfax-long-range-battery-electric-grey-cat_ma51520gr201429tr481944-7968f991-0157-4ccd-b250-ce0f3c765221",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-lifetime-fsd-awd-clean-carfax-long-range-battery-electric-grey-cat_ma51520gr201429mt20310tr481944-7968f991-0157-4ccd-b250-ce0f3c765221",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262018 Tesla Model 3 Lifetime FSD | AWD | Clean Carfax | Long Range Battery 2018 Tesla Model\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -904,7 +904,7 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-100d-electric-blue-cat_ma51520gr201430tr15319-c271a95a-1268-4d17-968c-616ddd24ef94",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-100d-electric-blue-cat_ma51520gr201430mt20308tr15319-c271a95a-1268-4d17-968c-616ddd24ef94",
       "packages": [
         "FSD Included",
         "EAP"
@@ -912,7 +912,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026recently replaced high-voltage battery, purchased Full Self-Driving, upgraded infotainment system, significant recent mechanica\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -931,7 +931,7 @@
       "seller_type": "Dealer",
       "seller_name": "Vancouver Mitsubishi",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-battery-i-lifetime-fsd-12k-value-no-collision-claim-electric-blue-cat_ma51520gr201429tr481944-e9b7d4c7-a46f-48a8-b8c4-75f2c5b7b9fc",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-battery-i-lifetime-fsd-12k-value-no-collision-claim-electric-blue-cat_ma51520gr201429mt20310tr481944-e9b7d4c7-a46f-48a8-b8c4-75f2c5b7b9fc",
       "packages": [
         "FSD Included",
         "Acceleration Boost"
@@ -939,7 +939,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262018 Tesla Model 3 Long Range Battery I Lifetime FSD ($12K VALUE) | No Collision Claim LIFE-TIME FULL SELF DRIVI\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -958,7 +958,7 @@
       "seller_type": "Dealer",
       "seller_name": "We Sell Autos",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-awd-w-fsd-acceleration-boost-pkg-low-km-electric-white-cat_ma51520gr201429tr15314-5e3176f6-a98f-4b9c-b45a-c87c47599634",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-awd-w-fsd-acceleration-boost-pkg-low-km-electric-white-cat_ma51520gr201429mt20310tr15314-5e3176f6-a98f-4b9c-b45a-c87c47599634",
       "packages": [
         "FSD Included",
         "Acceleration Boost"
@@ -966,7 +966,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model 3 Long Range AWD w/FSD, Acceleration Boost Pkg, LOW KM! Welcome to We Sell Autos,\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -985,14 +985,14 @@
       "seller_type": "Dealer",
       "seller_name": "Kelowna Toyota",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-performance-awd-ev-rebuild-status-electric-white-cat_ma51520gr201431tr9937-d8e714ea-b441-4d60-b1be-b916f0780bd5",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-performance-awd-ev-rebuild-status-electric-white-cat_ma51520gr201431mt20318tr9937-d8e714ea-b441-4d60-b1be-b916f0780bd5",
       "packages": [
         "EAP"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ve suite of driver assistance features. Enhanced autopilot capabilities and multiple sensors provi\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1011,14 +1011,14 @@
       "seller_type": "Dealer",
       "seller_name": "West Star Motors",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-7-passenger-no-accidents-electric-black-cat_ma51520gr201431tr15328-5ab9f5ca-01b1-4353-952d-986600b75dd0",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-7-passenger-no-accidents-electric-black-cat_ma51520gr201431mt20317tr15328-5ab9f5ca-01b1-4353-952d-986600b75dd0",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ox. 500 km of range -20 Turbine Wheels -Acceleration Boost ($3000 option) -Autopilot safety featur\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1044,7 +1044,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262019 Tesla Model 3 AWD+FSD INCLUS+CUIR+TOIT AWD+FSD INCLUS+CUIR+TOIT / LED+BAS KM+AUDI\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1070,7 +1070,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ON WHITE INTERIOR 489KM RANGE @98% CHARGE TESTED FULL SELF DRIVING INCLUDED AND PREMIUM CONNECTIVITY NEW BATTERY IN 2024 @ TES\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1089,14 +1089,14 @@
       "seller_type": "Dealer",
       "seller_name": "Best Price Auto Sales",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-electric-white-cat_ma51520gr201431tr15328-e37d2520-bdff-42bb-8de0-c3dde03568ec",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-electric-white-cat_ma51520gr201431mt20317tr15328-e37d2520-bdff-42bb-8de0-c3dde03568ec",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026a Model Y Long Range FULL SELF DRIVING! ACCELERATION BOOST! V14.3 LITE! LONG RANGE AWD! DUAL MOTOR\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1115,14 +1115,14 @@
       "seller_type": "Dealer",
       "seller_name": "LGA MOTORS",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-acceleration-boost-electric-red-cat_ma51520gr201431tr15328-507f0cfd-2702-45da-a3eb-791651f2bc5e",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-acceleration-boost-electric-red-cat_ma51520gr201431mt20317tr15328-507f0cfd-2702-45da-a3eb-791651f2bc5e",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model Y Long Range AWD *Acceleration boost CASH PRICE $39,995, FINANCE PRICE $37,9\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1141,42 +1141,16 @@
       "seller_type": "Dealer",
       "seller_name": "Jaguar Richmond/Land Rover Richmond",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-cybertruck-foundation-series-awd-full-self-driving-fsd-included-matte-black-wrap-fixed-side-steps-20-wheels-all-terrain-electric-black-cat_ma51520gr201434-eab236c8-5a1b-4628-9a49-b3862a1ac8a2",
+      "url": "https://www.autotrader.ca/offers/tesla-cybertruck-foundation-series-awd-full-self-driving-fsd-included-matte-black-wrap-fixed-side-steps-20-wheels-all-terrain-electric-black-cat_ma51520gr201434mt20324-eab236c8-5a1b-4628-9a49-b3862a1ac8a2",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262024 Tesla Cybertruck Foundation Series AWD | Full Self Driving (FSD) Included | Matte Black Wrap | Fixed Side Steps | 20 W\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
-    },
-    {
-      "id": "00f6082a4c35",
-      "title": "2025 Tesla Model 3",
-      "year": 2025,
-      "model": "Model 3",
-      "trim": "",
-      "price_cad": 51980,
-      "mileage_km": 16320,
-      "city": "Saint-Hubert",
-      "province": "QC",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Dealer",
-      "seller_name": "AutoFlash",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-premium-awd-570km-autonomie-fsd-permanent-electric-blue-cat_ma51520gr201429tr481946-b6683518-1d50-41bd-935a-cee49afb73c2",
-      "packages": [
-        "FSD Included"
-      ],
-      "hardware": null,
-      "evidence": "Description says: \u201c\u20262025 Tesla Model 3 PREMIUM AWD, 570KM AUTONOMIE, FSD PERMANENT +Avertisseur de d\u00e9rive de la trajectoire / Lane d\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-19",
-      "demo": false,
-      "missing_runs": 1
     },
     {
       "id": "83c61574700a",
@@ -1193,14 +1167,14 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-75d-awd-ltd-avail-electric-cat_ma51520gr201430tr15320-12af329f-4690-4a51-b3c8-5ad1db70f94d",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-75d-awd-ltd-avail-electric-cat_ma51520gr201430mt20308tr15320-12af329f-4690-4a51-b3c8-5ad1db70f94d",
       "packages": [
         "EAP"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026,104 km! All-wheel drive (Dual Motor) * Enhanced Autopilot * Black leather interior * Beautiful wo\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1219,14 +1193,14 @@
       "seller_type": "Dealer",
       "seller_name": "Gold Haus Auto Group",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-long-range-superlowkm-lifetime-fsd-6-seaters-electric-black-cat_ma51520gr201432tr15334-eb3fa991-ad19-4149-b2bd-8715612e2edb",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-long-range-superlowkm-lifetime-fsd-6-seaters-electric-black-cat_ma51520gr201432mt20313tr15334-eb3fa991-ad19-4149-b2bd-8715612e2edb",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u202620 Tesla Model X Long Range SuperLowKm | Lifetime FSD | 6 seaters Experience the future of luxury driving with th\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1245,14 +1219,14 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-plaid-awd-electric-cat_ma51520gr201430tr15325-22a6af91-c438-4ad1-ae95-74f87628b7a2",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-plaid-awd-electric-cat_ma51520gr201430mt20321tr15325-22a6af91-c438-4ad1-ae95-74f87628b7a2",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262021 Tesla Model S Plaid AWD Lifetime FSD paid and transferable Fully loaded all options available On\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1262,7 +1236,7 @@
       "year": 2020,
       "model": "Model X",
       "trim": "",
-      "price_cad": 44995,
+      "price_cad": 41495,
       "mileage_km": 128730,
       "city": "Laval",
       "province": "QC",
@@ -1271,14 +1245,14 @@
       "seller_type": "Dealer",
       "seller_name": "DESMEULES DODGE CHRYSLER JEEP INC.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-long-range-awd-full-fsd-inclus-5-passagers-electric-white-cat_ma51520gr201432tr15334-f652667b-37e4-4fec-b3e1-4a75db4711f7",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-long-range-awd-full-fsd-inclus-5-passagers-electric-white-cat_ma51520gr201432mt20313tr15334-f652667b-37e4-4fec-b3e1-4a75db4711f7",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262020 Tesla Model X Long Range AWD | Full Fsd inclus | 5 passagers 2020 TESLA MODEL X LONG RANGE AWD FULL\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1297,14 +1271,14 @@
       "seller_type": "Dealer",
       "seller_name": "West Star Motors",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-7-passenger-fsd-electric-red-cat_ma51520gr201431tr15328-820c8f08-2d89-437d-a73c-6d2904058f67",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-7-passenger-fsd-electric-red-cat_ma51520gr201431mt20317tr15328-820c8f08-2d89-437d-a73c-6d2904058f67",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026d until Dec.29,2029!! Comes with the Following: - Full Self-Driving included ($11,000 option) -7 Passenger ($3000 option) -75 k\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1323,14 +1297,14 @@
       "seller_type": "Dealer",
       "seller_name": "Speedway Motors",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-7-passenger-fsd-supervised-included-package-one-owner-no-accident-navigation-backup-camera-a-electric-black-cat_ma51520gr201431tr15328-6eb5125e-e05c-4e15-b2ea-0900d3d7ca1a",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-7-passenger-fsd-supervised-included-package-one-owner-no-accident-navigation-backup-camera-a-electric-black-cat_ma51520gr201431mt20317tr15328-6eb5125e-e05c-4e15-b2ea-0900d3d7ca1a",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262025 Tesla Model Y LONG RANGE AWD *7 PASSENGER*/ *FSD (SUPERVISED) INCLUDED PACKAGE*/ ONE OWNER/ NO ACCIDENT/ / N\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1349,14 +1323,14 @@
       "seller_type": "Dealer",
       "seller_name": "Brothers Deals On wheels",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-white-cat_ma51520gr201431tr15328-0b641110-4e35-4e4f-9ebe-7ffbb4bdda72",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-white-cat_ma51520gr201431mt20317tr15328-0b641110-4e35-4e4f-9ebe-7ffbb4bdda72",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026Self Driving Capability (Subscription) Acceleration Boost Premium Connectivity (Subscription) Pre\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1375,14 +1349,14 @@
       "seller_type": "Dealer",
       "seller_name": "UC Auto LTD",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-blue-cat_ma51520gr201431tr15328-4d98717d-4dfc-405f-99d9-c9adfd5abbda",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-blue-cat_ma51520gr201431mt20317tr15328-4d98717d-4dfc-405f-99d9-c9adfd5abbda",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ar seats - Dual-motor all-wheel drive - Acceleration Boost shown as included - Center touchscreen\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1401,7 +1375,7 @@
       "seller_type": "Dealer",
       "seller_name": "DC Motor Sales Inc.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-fsd-acceleration-pkg-tesla-warranty-electric-white-cat_ma51520gr201431tr15328-00d3363d-fa28-495f-af16-06030d46a34b",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-fsd-acceleration-pkg-tesla-warranty-electric-white-cat_ma51520gr201431mt20317tr15328-00d3363d-fa28-495f-af16-06030d46a34b",
       "packages": [
         "FSD Included",
         "Acceleration Boost"
@@ -1409,7 +1383,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20262021 Tesla Model Y LONG RANGE AWD | FSD | ACCELERATION PKG | TESLA WARRANTY ONE OWNER FRANCHISE DEA\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1428,14 +1402,14 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-cat_ma51520gr201431tr15328-2931a7c3-b90c-4269-a18c-b44542b8151c",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-electric-cat_ma51520gr201431mt20317tr15328-2931a7c3-b90c-4269-a18c-b44542b8151c",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026SEATER \u2013 PREMIUM WHITE INTERIOR \u2013 WITH ACCELERATION BOOST 70,000 km | Midnight Silver Metallic |\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1454,7 +1428,7 @@
       "seller_type": "Dealer",
       "seller_name": "DC Motor Sales Inc.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-one-owner-fsd-acceleration-pkg-grok-assistant-tesla-warranty-electric-white-cat_ma51520gr201431tr15328-830bf509-e133-4896-a1d6-4a632263fbdf",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-one-owner-fsd-acceleration-pkg-grok-assistant-tesla-warranty-electric-white-cat_ma51520gr201431mt20317tr15328-830bf509-e133-4896-a1d6-4a632263fbdf",
       "packages": [
         "FSD Included",
         "Acceleration Boost"
@@ -1462,7 +1436,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20262023 Tesla Model Y LONG RANGE AWD | ONE OWNER | FSD | ACCELERATION PKG | GROK ASSISTANT | TESLA WARRANTY ONE OW\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1488,7 +1462,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ree transferable supercharging for life SC01 at any Tesla supercharger in North Amer\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1507,14 +1481,14 @@
       "seller_type": "Dealer",
       "seller_name": "West Star Motors",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-awd-white-on-white-electric-white-cat_ma51520gr201429tr15314-6b34924a-2c88-47fa-9d4c-ed11eddf4149",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-awd-white-on-white-electric-white-cat_ma51520gr201429mt20310tr15314-6b34924a-2c88-47fa-9d4c-ed11eddf4149",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026h Battery with Approx. 518 km of Range -Acceleration Boost ($2000 option) -Autopilot safety featur\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1533,14 +1507,14 @@
       "seller_type": "Dealer",
       "seller_name": "Volvo Cars Waterloo (Policaro)",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-rwd-enhanced-autopilot-included-electric-blue-cat_ma51520gr201429-7e52c1ea-395a-4aca-97d3-4be2baf61d65",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-rwd-enhanced-autopilot-included-electric-blue-cat_ma51520gr201429mt20286-7e52c1ea-395a-4aca-97d3-4be2baf61d65",
       "packages": [
         "EAP"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model 3 RWD - Enhanced Autopilot Included CLEAN CARFAX - FULLY ELECTRIC\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1559,14 +1533,14 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-2020-tesla-model-x-long-range-plus-lifetime-fsd-electric-white-cat_ma51520gr201432tr15335-19a3f480-1f22-4012-a08b-06fc0cd634ea",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-2020-tesla-model-x-long-range-plus-lifetime-fsd-electric-white-cat_ma51520gr201432mt20314tr15335-19a3f480-1f22-4012-a08b-06fc0cd634ea",
       "packages": [
         "FSD Included"
       ],
       "hardware": "HW3",
       "evidence": "Software screen photo: 'Full Self-Driving Capability \u2014 Included package'",
       "evidence_type": "Photo-verified",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1585,14 +1559,14 @@
       "seller_type": "Dealer",
       "seller_name": "Garage Marc Julien",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-plaid-fsd-inclus-electric-blue-cat_ma51520gr201430tr15325-6aad9684-98a5-4ab0-b962-55b387b80277",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-plaid-fsd-inclus-electric-blue-cat_ma51520gr201430mt20321tr15325-6aad9684-98a5-4ab0-b962-55b387b80277",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model S Plaid & FSD INCLUS\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1611,14 +1585,14 @@
       "seller_type": "Dealer",
       "seller_name": "Steele Jaguar Land Rover Halifax",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-launch-series-electric-grey-cat_ma51520gr201431tr15329-37246888-b5ec-4bf3-9c41-06f478dd3958",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-launch-series-electric-grey-cat_ma51520gr201431mt20317tr15329-37246888-b5ec-4bf3-9c41-06f478dd3958",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026esla Model Y Long Range Launch Series LIKE NEW !! FULL SELF DRIVING PACKAGE\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1637,14 +1611,14 @@
       "seller_type": "Dealer",
       "seller_name": "Carz R Us",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-battery-electric-black-cat_ma51520gr201429tr481944-7d779969-a02e-47b2-bc8a-2ff7eda703de",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-battery-electric-black-cat_ma51520gr201429mt20310tr481944-7d779969-a02e-47b2-bc8a-2ff7eda703de",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Great condition. This vehicle comes equipped with Full Self Driving , power trunk, heated seats , and a fully functional touchs\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1663,14 +1637,14 @@
       "seller_type": "Dealer",
       "seller_name": "Carz R Us",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-electric-black-cat_ma51520gr201431tr15328-8781d275-a929-4673-8df3-1584dad703e8",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-electric-black-cat_ma51520gr201431mt20317tr15328-8781d275-a929-4673-8df3-1584dad703e8",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Great condition. This vehicle comes equipped with Full Self Driving , power trunk, heated seats , and a fully functional touchs\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1689,14 +1663,14 @@
       "seller_type": "Dealer",
       "seller_name": "Carz R Us",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-electric-black-cat_ma51520gr201431tr15328-2d1d1bdb-49d9-4731-b563-8bb6dd10cbf1",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-electric-black-cat_ma51520gr201431mt20317tr15328-2d1d1bdb-49d9-4731-b563-8bb6dd10cbf1",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Great condition. This vehicle comes equipped with Full Self Driving , power trunk, heated seats , and a fully functional touchs\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1715,14 +1689,14 @@
       "seller_type": "Dealer",
       "seller_name": "Carz R Us",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-awd-electric-blue-cat_ma51520gr201429tr15314-9db32abb-6b30-452c-85fb-61488e6104da",
+      "url": "https://www.autotrader.ca/offers/tesla-model-3-long-range-awd-electric-blue-cat_ma51520gr201429mt20310tr15314-9db32abb-6b30-452c-85fb-61488e6104da",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ity | 2 Cards | 2022 Tesla Model 3 Long Range AWD FSD Package Equipped | Auto Park Features Equipped | Navigation\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1741,14 +1715,14 @@
       "seller_type": "Private",
       "seller_name": "",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-75d-awd-gull-wing-doors-6-seats-white-interior-electric-cat_ma51520gr201432tr15333-c152547b-69b4-4ccb-ab3b-2c4971bcc6f6",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-75d-awd-gull-wing-doors-6-seats-white-interior-electric-cat_ma51520gr201432mt20302tr15333-c152547b-69b4-4ccb-ab3b-2c4971bcc6f6",
       "packages": [
         "EAP"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026y, games Adjustable air ride suspension Enhanced autopilot - NOT SELF DRIVING Back up camera, fron\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1767,14 +1741,14 @@
       "seller_type": "Dealer",
       "seller_name": "Kars Auto Sales",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-75d-4dr-suv-awd-electric-dd-electric-blue-cat_ma51520gr201432tr15333-406379ed-aea6-4ced-b88c-fd41cb1af925",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-75d-4dr-suv-awd-electric-dd-electric-blue-cat_ma51520gr201432mt20309tr15333-406379ed-aea6-4ced-b88c-fd41cb1af925",
       "packages": [
         "FSD Included"
       ],
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026dr SUV AWD (electric DD) 2018 Tesla Model X AWD | Full Self-Driving Included | $33,888 Experience luxury, technology and except\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1800,7 +1774,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026E EVENT! LOWEST PRICES IN MARKET GUARANTEED! *AWD FULL SELF DRIVING INCLUDED AT NO ADDITIONAL COST!* FINANCE PURCHASE PRICE: $3\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1819,14 +1793,14 @@
       "seller_type": "Dealer",
       "seller_name": "Tiger Auto Sales Ltd.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-x-75d-full-self-driving-premium-connectivity-cert-electric-blue-cat_ma51520gr201432tr15333-6ee86420-0a7d-4c22-a7a4-08f8da5192da",
+      "url": "https://www.autotrader.ca/offers/tesla-model-x-75d-full-self-driving-premium-connectivity-cert-electric-blue-cat_ma51520gr201432mt20302tr15333-6ee86420-0a7d-4c22-a7a4-08f8da5192da",
       "packages": [
         "FSD Included"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u2026TY, CERT BLUE ON WHITE TESLA MODEL X 6 SEATER HAS FULL SELF DRIVING INCLUDED FREE PREMIUM CONNECTIVITY EXTENDED WARRANTY OPTION\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     },
@@ -1845,16 +1819,16 @@
       "seller_type": "Dealer",
       "seller_name": "ALFAISAL MOTOR LTD.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-360cam-fsd-computer-3-acceleration-boost-electric-black-cat_ma51520gr201431tr15328-0d95013b-34d6-4b1b-bd00-d52ebeaec596",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-360cam-fsd-computer-3-acceleration-boost-electric-black-cat_ma51520gr201431mt20317tr15328-0d95013b-34d6-4b1b-bd00-d52ebeaec596",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026el Y Long Range 360Cam, FSD Computer 3, Acceleration Boost This vehicle is not drivable and not ce\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-21",
       "demo": false,
-      "missing_runs": 1
+      "missing_runs": 0
     },
     {
       "id": "e8099490c3ee",
@@ -1871,14 +1845,40 @@
       "seller_type": "Dealer",
       "seller_name": "715 Motor Haus Ltd.",
       "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-acceleration-boost-bc-car-no-accidents-reported-electric-white-cat_ma51520gr201431tr15328-c0d489f5-6798-4729-9b8b-44333b3ac0c3",
+      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-acceleration-boost-bc-car-no-accidents-reported-electric-white-cat_ma51520gr201431mt20317tr15328-c0d489f5-6798-4729-9b8b-44333b3ac0c3",
       "packages": [
         "Acceleration Boost"
       ],
       "hardware": null,
       "evidence": "Description says: \u201c\u20262020 Tesla Model Y Long Range AWD | Acceleration Boost | BC Car | No Accidents Reported BC car\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "demo": false,
+      "missing_runs": 0
+    },
+    {
+      "id": "a9cf63671f2a",
+      "title": "2021 Tesla Model S",
+      "year": 2021,
+      "model": "Model S",
+      "trim": "",
+      "price_cad": 79000,
+      "mileage_km": 60000,
+      "city": "Saint-Philippe",
+      "province": "QC",
+      "lat": null,
+      "lon": null,
+      "seller_type": "Private",
+      "seller_name": "",
+      "source": "AutoTrader.ca",
+      "url": "https://www.autotrader.ca/offers/tesla-model-s-plaid-electric-grey-cat_ma51520gr201430tr15325-5d2c50d2-0328-45f9-8b3b-5ea22e8efa38",
+      "packages": [
+        "FSD Included"
+      ],
+      "hardware": null,
+      "evidence": "Description says: \u201c\u2026eurs offrant une acc\u00e9l\u00e9ration incroyable - Pack \u00ab Full Self-Driving \u00bb inclus - Deux jeux complets de pneus et de jantes \u2014 8 pne\u2026\u201d",
+      "evidence_type": "Description match",
+      "first_seen": "2026-12-21",
       "demo": false,
       "missing_runs": 0
     }
