@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:35:34.955842Z",
+  "generated_at": "2026-12-25T19:23:24.423312Z",
   "source_note": "Written by FSDTracker/tools/fsd_scraper.py (v4). A listing is included only when FSD/EAP/Boost/SC01 is photo-verified from the software screen or matched in the listing description with an ownership claim (included/purchased/lifetime/package) \u2014 hardware-only mentions (FSD computer, capability, TACC/Autosteer) and time-limited FSD promos are rejected. Evidence quotes the exact matched wording.",
   "listings": [
     {
@@ -24,7 +24,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026erformance, Dual Motor All-Wheel Drive, Acceleration Boost (0-60 in 3.5s), Panoramic Glass Roof, H\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -50,7 +50,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026otor All-Wheel Drive Long Range Battery Acceleration Boost Package Single-Speed Automatic Transmis\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -76,7 +76,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026otor All-Wheel Drive Long Range Battery Acceleration Boost Package Single-Speed Automatic Transmis\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -86,7 +86,7 @@
       "year": 2022,
       "model": "Model X",
       "trim": "",
-      "price_cad": 79900,
+      "price_cad": 78900,
       "mileage_km": 70300,
       "city": "Concord",
       "province": "ON",
@@ -102,7 +102,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20262022 Tesla Model X E 500 kW Pre-Paid FSD I YOKE I 7 SEATS I White Interior This vehicle has the high\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -128,7 +128,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026uration - Full Self Driving Computer 3 -Enhanced Autopilot - Traffic-Aware Cruise Control - Autost\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -154,7 +154,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026ual Motor Long Range AWD l Computer 3 l Acceleration Boost PKG l White Interiror At McWilliam Auto\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -180,7 +180,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262021 Tesla Model Y Long Range Acceleration Boost! Immaculate 2021 Tesla Model Y Long Ran\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -206,7 +206,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X 6 Passenger | Full Self Driving Included 2016\u20132026 Electric Inventory Available | Largest S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -232,7 +232,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Following: -6 Passenger ($8500 option) -Enhanced Autopilot w/ Summon, Auto Lane Change, Auto-park\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -258,7 +258,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model Y E 317 kW Long Range AWD |Acceleration Boost |Clean Carfax |White interior CASH PRIC\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -284,7 +284,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X Low Km | 6 Passenger | Full Self Driving Included 2016\u20132026 Electric Inventory Available | Largest S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -310,7 +310,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262013 Tesla Model S E 270 kW 85 FREE LIFETIME SUPERCHARGING FREE SUPERCHARGING, SAFETY INCLUDED, cl\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -336,7 +336,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X E 500 kW 6 Passenger | Full Self Driving Included 2016\u20132026 Electric Inventory Available | Largest S\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -362,7 +362,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262023 Tesla Model X E 500 kW Full Self Driving Included | 7 Passenger | Low Km 2016\u20132026 Electric Inventor\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -388,7 +388,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262014 Tesla Model S P85 SC01 Free lifetime supercharging Beautiful M\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -414,7 +414,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ry: 75 kWh \u2013 385km range on full charge Free Unlimited Supercharging for Life (Fully Transferable) Free Prem\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -440,7 +440,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026esla Model S 2013 Tesla Model S RWD 70 FREE UNLIMITED SUPERCHARGING. MAIN BATTERY REPLACED BY TESLA IN 2021\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -466,7 +466,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Long Range AWD UPGRADES INCLUDED: Tesla Acceleration Boost ($3000 + HST) Matte Full-Body PPF Wrap\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -494,32 +494,6 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-24",
       "demo": false,
-      "missing_runs": 0
-    },
-    {
-      "id": "4af1d40433e0",
-      "title": "2018 Tesla Model S",
-      "year": 2018,
-      "model": "Model S",
-      "trim": "",
-      "price_cad": 28900,
-      "mileage_km": 210787,
-      "city": "Barrie",
-      "province": "ON",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Private",
-      "seller_name": "",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-100d-electric-blue-cat_ma51520gr201430tr15319-dbdd905c-6601-4e33-9051-c626eb55749d",
-      "packages": [
-        "EAP"
-      ],
-      "hardware": "HW3",
-      "evidence": "Description says: \u201c\u2026ng Capability included, FSD Computer 3, Enhanced Autopilot, Smart Air Suspension, premium audio, S\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-23",
-      "demo": false,
       "missing_runs": 1
     },
     {
@@ -544,7 +518,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026onduite \u00e9lectrique moderne avec la technologie de conduite enti\u00e8rement autonome (sous surveillance). Dot\u00e9e d&#x27;\u00e9quipements premium et d&\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -570,7 +544,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model S E 500 kW Dual Motor AWD FSD Winter PKG *LEASE ONLY* Nous sommes fier de vous offrir cet\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -596,7 +570,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model X 2023 Tesla Model X | Lifetime Paid FSD | 6 Seater 2023 Tesla Model X Long Range AWD | Lifetime Pai\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -622,7 +596,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026del S Plaid in excellent condition, equipped with Full Self-Driving (FSD) . Premium Features &amp; Protection: Full Self-Drivin\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -648,7 +622,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ssist, and adaptive cruise control. The Enhanced Autopilot package offers cutting-edge convenience\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -674,7 +648,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ures, Including 22-Inch Turbine Wheels, Enhanced Autopilot, Six-Seat Configuration, Yoke Steering\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -700,7 +674,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model 3 Long Range AWD LOW KM/AWD/ACCELERATION BOOST \u2013 Finance or Pay Cash, the price is the\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -727,7 +701,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026need the vehicle Vehicle purchased with Enhanced AutoPilot ($7500 upgrade) FSD is additional $50 p\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -753,35 +727,9 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262016 Tesla Model X P90D| FREE LIFETIME SUPERCHARGING 2016 TESLA MODEL X P90D LUDICROUS AWD B\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
-    },
-    {
-      "id": "e3c48e240d42",
-      "title": "2015 Tesla Model S",
-      "year": 2015,
-      "model": "Model S",
-      "trim": "",
-      "price_cad": 26400,
-      "mileage_km": 155000,
-      "city": "Laval",
-      "province": "QC",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Private",
-      "seller_name": "",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-s-4dr-sdn-awd-p90d-electric-cat_ma51520gr201430tr486463-0a4c3740-2b9e-4b93-9134-f79df5f29470",
-      "packages": [
-        "EAP"
-      ],
-      "hardware": null,
-      "evidence": "Description says: \u201c\u2026MENTS ET OPTIONS - Autopilote am\u00e9lior\u00e9 (Enhanced Autopilot) - Ensemble d&#x27;am\u00e9liorations haut d\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-23",
-      "demo": false,
-      "missing_runs": 1
     },
     {
       "id": "d18638c2fa8f",
@@ -805,7 +753,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262018 Tesla Model 3 E 317 kW Lifetime FSD | AWD | Clean Carfax | Long Range Battery 2018 Tesla Model\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -834,7 +782,7 @@
       "evidence_type": "Description match",
       "first_seen": "2026-12-24",
       "demo": false,
-      "missing_runs": 0
+      "missing_runs": 1
     },
     {
       "id": "a1d009b2a672",
@@ -859,7 +807,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026la Model 3 E 317 kW Long Range Battery I Lifetime FSD ($12K VALUE) | No Collision Claim LIFE-TIME FULL SELF DRIVI\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -886,7 +834,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model 3 E 317 kW Long Range AWD w/FSD, Acceleration Boost Pkg, LOW KM! Welcome to We Sell Autos,\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -912,7 +860,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ve suite of driver assistance features. Enhanced autopilot capabilities and multiple sensors provi\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -938,7 +886,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ox. 500 km of range -20 Turbine Wheels -Acceleration Boost ($3000 option) -Autopilot safety featur\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -964,7 +912,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262019 Tesla Model 3 AWD+FSD INCLUS+CUIR+TOIT AWD+FSD INCLUS+CUIR+TOIT / LED+BAS KM+AUDI\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -990,7 +938,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026E 317 kW Long Range FULL SELF DRIVING! ACCELERATION BOOST! V14.3 LITE! LONG RANGE AWD! DUAL MOTOR\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1016,7 +964,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model Y E 317 kW Long Range AWD *Acceleration boost CASH PRICE $39,995, FINANCE PRICE $37,9\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1042,7 +990,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Cybertruck E 447 kW Foundation Series AWD | Full Self Driving (FSD) Included | Matte Black Wrap | Fixed Side Steps | 20 W\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1068,7 +1016,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026,104 km! All-wheel drive (Dual Motor) * Enhanced Autopilot * Black leather interior * Beautiful wo\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1094,7 +1042,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Model X E 398 kW Long Range SuperLowKm | Lifetime FSD | 6 seaters Experience the future of luxury driving with th\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1120,7 +1068,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262021 Tesla Model S E 761 kW Plaid AWD Lifetime FSD paid and transferable Fully loaded all options available On\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1146,35 +1094,9 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262020 Tesla Model X E 398 kW Long Range AWD | Full Fsd inclus | 5 passagers 2020 TESLA MODEL X LONG RANGE AWD FULL\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
-    },
-    {
-      "id": "b9f4020afbba",
-      "title": "2025 Tesla Model Y E 317 kW",
-      "year": 2025,
-      "model": "Model Y",
-      "trim": "",
-      "price_cad": 55995,
-      "mileage_km": 85489,
-      "city": "Mississauga",
-      "province": "ON",
-      "lat": null,
-      "lon": null,
-      "seller_type": "Dealer",
-      "seller_name": "Speedway Motors",
-      "source": "AutoTrader.ca",
-      "url": "https://www.autotrader.ca/offers/tesla-model-y-long-range-awd-7-passenger-fsd-supervised-included-package-one-owner-no-accident-navigation-backup-camera-a-electric-black-cat_ma51520gr201431mt20317tr15328-6eb5125e-e05c-4e15-b2ea-0900d3d7ca1a",
-      "packages": [
-        "FSD Included"
-      ],
-      "hardware": null,
-      "evidence": "Description says: \u201c\u2026a Model Y E 317 kW LONG RANGE AWD *7 PASSENGER*/ *FSD (SUPERVISED) INCLUDED PACKAGE*/ ONE OWNER/ NO ACCIDENT/ / N\u2026\u201d",
-      "evidence_type": "Description match",
-      "first_seen": "2026-12-23",
-      "demo": false,
-      "missing_runs": 1
     },
     {
       "id": "ede7f3e9201e",
@@ -1198,7 +1120,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026Self Driving Capability (Subscription) Acceleration Boost Premium Connectivity (Subscription) Pre\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1224,7 +1146,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ar seats - Dual-motor all-wheel drive - Acceleration Boost shown as included - Center touchscreen\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1251,7 +1173,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20262021 Tesla Model Y E 317 kW LONG RANGE AWD | FSD | ACCELERATION PKG | TESLA WARRANTY ONE OWNER FRANCHISE DEA\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1277,7 +1199,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026SEATER \u2013 PREMIUM WHITE INTERIOR \u2013 WITH ACCELERATION BOOST 70,000 km | Midnight Silver Metallic |\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1304,7 +1226,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026sla Model Y E 317 kW LONG RANGE AWD | ONE OWNER | FSD | ACCELERATION PKG | GROK ASSISTANT | TESLA WARRANTY ONE OW\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1330,7 +1252,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026h Battery with Approx. 518 km of Range -Acceleration Boost ($2000 option) -Autopilot safety featur\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1356,7 +1278,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model 3 E 202 kW RWD - Enhanced Autopilot Included CLEAN CARFAX - FULLY ELECTRIC\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1382,7 +1304,7 @@
       "hardware": "HW3",
       "evidence": "Software screen photo: 'Full Self-Driving Capability \u2014 Included package'",
       "evidence_type": "Photo-verified",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1408,7 +1330,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u20262022 Tesla Model S E 761 kW Plaid & FSD INCLUS\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1434,7 +1356,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026l Y E 317 kW Long Range Launch Series LIKE NEW !! FULL SELF DRIVING PACKAGE\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1460,7 +1382,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Great condition. This vehicle comes equipped with Full Self Driving , power trunk, heated seats , and a fully functional touchs\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1486,7 +1408,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Great condition. This vehicle comes equipped with Full Self Driving , power trunk, heated seats , and a fully functional touchs\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1512,7 +1434,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Great condition. This vehicle comes equipped with Full Self Driving , power trunk, heated seats , and a fully functional touchs\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1538,7 +1460,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ity | 2 Cards | 2022 Tesla Model 3 Long Range AWD FSD Package Equipped | Auto Park Features Equipped | Navigation\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1564,7 +1486,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026y, games Adjustable air ride suspension Enhanced autopilot - NOT SELF DRIVING Back up camera, fron\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1590,7 +1512,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026dr SUV AWD (electric DD) 2018 Tesla Model X AWD | Full Self-Driving Included | $33,888 Experience luxury, technology and except\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1616,7 +1538,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026E EVENT! LOWEST PRICES IN MARKET GUARANTEED! *AWD FULL SELF DRIVING INCLUDED AT NO ADDITIONAL COST!* FINANCE PURCHASE PRICE: $3\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1642,7 +1564,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026TY, CERT BLUE ON WHITE TESLA MODEL X 6 SEATER HAS FULL SELF DRIVING INCLUDED FREE PREMIUM CONNECTIVITY EXTENDED WARRANTY OPTION\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1668,7 +1590,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20267 kW Long Range 360Cam, FSD Computer 3, Acceleration Boost This vehicle is not drivable and not ce\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1694,7 +1616,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Tesla Model Y E 317 kW Long Range AWD | Acceleration Boost | BC Car | No Accidents Reported BC car\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1720,7 +1642,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u20262018 Tesla Model X E 478 kW NO ACCIDENTS l FSD INCLUDED l 7 PASSENGER Beautiful Black on White Tesla Model\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1746,7 +1668,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026ed technology-not to mention the inclusion of the Full Self-Driving (Autopilot) package. Available as a pre-owned vehicle at Ol\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1772,7 +1694,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026uchscreen - Rearview and side cameras - Acceleration Boost - Front trunk - Regenerative braking -\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1798,7 +1720,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026Clean Carfax 2020 Tesla Model Y Long Range AWD | Full Self-Driving Included | Clean Carfax | Dual Motor The Model Y With One o\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1824,7 +1746,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026clean record 6 passengers seats (2 captain seats) FSD (Full Self Drive) included Internet connectivity included T\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1850,7 +1772,7 @@
       "hardware": null,
       "evidence": "Description says: \u201c\u2026AUTOPILOTE ENGLISH 2025 Tesla Model Y Dual Motor, FSD Included \u2022 FSD (Full Self-Driving) included, $10,000 value\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     },
@@ -1876,7 +1798,7 @@
       "hardware": "HW3",
       "evidence": "Description says: \u201c\u2026ge AWD - PERMOANCE MODEL - DUAL MOTOR - ACCELERATION BOOST PACKAGE - AUTOPILOT - EXCELLENT HISTORY\u2026\u201d",
       "evidence_type": "Description match",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "demo": false,
       "missing_runs": 0
     }
